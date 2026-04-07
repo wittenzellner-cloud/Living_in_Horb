@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jetzt buchen</title>
+  <meta name="description" content="GitHub Pages Demo für Kurzzeitvermietung." />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a href="index.html"><strong>Wohnen auf Zeit</strong></a>
+        <div class="links">
+          <a href="apartments.html">Apartments</a>
+          <a href="jetzt-buchen.html">Jetzt buchen</a>
+          <a href="firmenkunden.html">Firmenkunden</a>
+          <a href="ablauf.html">Ablauf</a>
+          <a href="faq.html">FAQ</a>
+          <a href="kontakt.html">Kontakt</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    
+<section class="hero">
+  <span class="badge">Buchung</span>
+  <h1>Jetzt buchen</h1>
+  <p>Diese statische Demo zeigt den Formularaufbau. Für echte Buchungen braucht die Seite ein Backend.</p>
+</section>
+
+<section>
+  <div class="notice small">Diese Demo sendet noch keine echten Daten an ein Backend.</div>
+  <form class="card" onsubmit="return handleDemoSubmit(event)">
+    <div class="formgrid">
+      <label>Apartment
+        <select name="apartment" required>
+          <option value="">Bitte wählen</option>
+          <option>Apartment 1</option>
+          <option>Apartment 2</option>
+          <option>Apartment 3</option>
+        </select>
+      </label>
+      <label>Anreise
+        <input type="date" name="arrival" required />
+      </label>
+      <label>Abreise
+        <input type="date" name="departure" required />
+      </label>
+      <label>Personen
+        <input type="number" name="guests" min="1" value="1" required />
+      </label>
+    </div>
+    <div class="formgrid">
+      <label>Vorname
+        <input type="text" name="firstName" required />
+      </label>
+      <label>Nachname
+        <input type="text" name="lastName" required />
+      </label>
+      <label>E-Mail
+        <input type="email" name="email" required />
+      </label>
+      <label>Telefon
+        <input type="text" name="phone" required />
+      </label>
+    </div>
+    <label>Nachricht
+      <textarea name="message" placeholder="Optional"></textarea>
+    </label>
+    <label><input type="checkbox" required /> Hausregeln akzeptiert</label>
+    <label><input type="checkbox" required /> Datenschutz akzeptiert</label>
+    <div class="btnrow">
+      <button class="btn" type="submit">Demo absenden</button>
+    </div>
+    <p id="demoResult" class="small"></p>
+  </form>
+</section>
+
+  </main>
+
+  <footer>
+    <div class="wrap small">
+      <p><strong>Wohnen auf Zeit</strong> · Demo für GitHub Pages</p>
+      <p>
+        <a href="impressum.html">Impressum</a> ·
+        <a href="datenschutz.html">Datenschutz</a> ·
+        <a href="buchungsbedingungen.html">Buchungsbedingungen</a>
+      </p>
+    </div>
+  </footer>
+  <script src="assets/script.js"></script>
+</body>
+</html>
